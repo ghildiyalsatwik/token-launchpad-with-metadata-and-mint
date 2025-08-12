@@ -23,7 +23,7 @@ export default function TokenLaunchpad({mintAddress, setMintAddress, isMinted, s
 
     async function createToken() {
 
-        let metadata = {name: name, symbol: symbol, url: url}
+        let metadata = {name: name, symbol: symbol, image: url}
 
         let pinata_uri
 
